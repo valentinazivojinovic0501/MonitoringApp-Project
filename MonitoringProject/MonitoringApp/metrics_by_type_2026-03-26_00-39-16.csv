@@ -1,0 +1,5 @@
+RequestType,TotalRequests,ErrorRequests,SlowRequests,P50,P95,P99
+GET,14,6,5,154,0,248,0,248,0
+POST,10,0,4,134,0,205,0,205,0
+DBQuery,15,1,7,134,0,201,0,201,0
+ExternalAPI,11,1,5,122,0,221,0,221,0
